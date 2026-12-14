@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/student_mcp/__init__.py
+src/student_mcp/db.py
+src/student_mcp/server.py
+src/student_mcp.egg-info/PKG-INFO
+src/student_mcp.egg-info/SOURCES.txt
+src/student_mcp.egg-info/dependency_links.txt
+src/student_mcp.egg-info/top_level.txt
+tests/test_db.py
